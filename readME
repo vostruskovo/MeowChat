@@ -5,3 +5,83 @@ Open edge://extensions.
 Turn on Developer mode.
 Click Load unpacked and select the miauchat folder.
 Click the MiauChat icon in the toolbar (it may be under the puzzle icon).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+MiauChat
+
+Encrypted group chat and file sharing for Microsoft Edge.
+
+Install
+Extract MiauChat.zip to a folder you will keep. Deleting that folder removes the app.
+In Edge, open edge://extensions.
+Turn on Developer mode.
+Click Load unpacked and select the miauchat folder.
+Click the MiauChat icon in the toolbar (it may be under the puzzle icon).
+Start chatting
+Field	What to type
+Room name	Any name. Everyone types the same one
+Password	12 characters or more. Everyone types the same one
+Nickname	Your own
+Relay server	ntfy.sh. Everyone uses the same one
+Connection	Direct, or Tor (see below)
+
+Click Join. To invite someone, send them the zip, then share the password in person or through another secure app.
+
+Using the chat
+Send a message: type it and press Enter.
+Send a file: click the paperclip.
+Receive a file: click Download.
+Another room: click New tab. All tabs must use the same Tor setting (and, with Tor, the same relay).
+Leave: click Leave.
+
+You only receive what is sent while you are in the room. There is no history.
+
+Hide your IP with Tor (optional)
+Install Tor Browser from https://www.torproject.org and keep it open.
+In MiauChat, choose Use Tor: Tor Browser open (port 9150) and click Join.
+Check that the top of the chat says encrypted · Tor.
+Each person must turn it on to hide their own IP.
+It replaces any system proxy for your other websites.
+It is slower, and the relay may limit or block Tor.
+Files
+On ntfy.sh: up to 18 MB per file. Daily quotas may stop you sooner.
+On other relays: up to 100 MB, only if that server allows it.
+Files expire from the relay after about 3 hours.
+Other relay servers
+
+If ntfy.sh is down, everyone can switch to the same one of these (not tested):
+
+ntfy.envs.net
+ntfy.adminforge.de
+ntfy.mzte.de
+ntfy.tedomum.fr
+ntfy.jae.fi
+Safety
+Messages, files and file names are encrypted on your PC (AES-256).
+The relay cannot read them, but sees your IP (unless you use Tor or a VPN), timing and sizes.
+Anyone with the password can read the chat and use any nickname.
+If the password leaks, captured messages can be decrypted.
+JPG, PNG and WebP photos have hidden data removed. Videos and documents do not.
+Only open files from people you trust.
+This app has not been audited. Do not rely on it where someone's safety is at stake.
+Problems
+Problem	Try
+Others don't appear	Check room, password and relay are identical
+"Tor not reachable"	Open Tor Browser and wait until it connects
+"Relay limit reached"	Wait, or everyone switches relay
+"offline, retrying"	Check your internet, or try another relay
+Update
+
+Replace the files in your miauchat folder, click Reload in edge://extensions, then reopen the chat.

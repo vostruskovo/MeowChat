@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="icon.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MiauChat</title>
+<link rel="stylesheet" href="chat.css">
+</head>
+<body>
+<form id="join">
+  <img src="icon.png" alt="" width="88" height="88">
+  <h1>MiauChat</h1>
+  <p class="tag">End-to-end encrypted chat</p>
+  <input id="room" placeholder="Room name" maxlength="40" required autocomplete="off">
+  <input id="pass" type="password" placeholder="Password (12+ characters)" minlength="12" required autocomplete="off">
+  <input id="nick" placeholder="Nickname" maxlength="20" required autocomplete="off">
+  <input id="server" value="ntfy.sh" placeholder="Relay server" required autocomplete="off">
+  <select id="tor" aria-label="Tor">
+    <option value="">Direct connection (relay sees your IP)</option>
+    <option value="9150">Use Tor: Tor Browser open (port 9150)</option>
+    <option value="9050">Use Tor: Tor service (port 9050)</option>
+  </select>
+  <button>Join</button>
+  <p id="error"></p>
+  <p class="badges"><span>AES-256-GCM</span><span>PBKDF2 · 600k</span><span>No account</span></p>
+</form>
+<main id="chat" hidden>
+  <header><img src="icon.png" alt="" width="36" height="36"><b id="title"></b><span id="status"></span><a href="chat.html" target="_blank" rel="noopener">New tab</a><button id="leave">Leave</button></header>
+  <p id="people"></p>
+  <ul id="log"></ul>
+  <form id="send"><input id="file" type="file" hidden><button type="button" id="attach" title="Send a file">📎</button><input id="text" placeholder="Message" maxlength="1000" autocomplete="off"><button>Send</button></form>
+</main>
+<script src="chat.js"></script>
+</body>
+</html>
